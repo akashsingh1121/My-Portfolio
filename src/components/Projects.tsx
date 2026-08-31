@@ -29,7 +29,7 @@ const project: Project[] = [
     tech: ["HTML", "CSS", "JavaScript", "Responsive"],
     hue: "linear-gradient(135deg, #FF5B2E, #F2C744)",
     shape: "wave",
-    image: "/public/ramen.png",
+    image: "./ramen.png",
     link: "https://ramenkuraku.com/",
   },
   {
@@ -42,7 +42,7 @@ const project: Project[] = [
     tech: ["Wordpress", "HTML", "CSS", "JavaScript", "PHP", "Woocommerce"],
     hue: "linear-gradient(135deg, #1a365d, #2d5a87)",
     shape: "grid",
-    image: "/public/aralynsboutique.jpg",
+    image: "./aralynsboutique.png",
     link: "https://aralynsboutique.com/",
   },
   {
